@@ -1,0 +1,5 @@
+# .gitignore
+sapeha/
+.venv/
+__pycache__/
+*.pyc
